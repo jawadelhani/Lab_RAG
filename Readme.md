@@ -1,4 +1,4 @@
-# Lab 2 - Local RAG App with Ollama and LangChain
+# Lab 2 - Local RAG App with Ollama and LangChain - JAWAD EL HANI
 
 A small question-answering app that answers questions about a PDF using only local models, and shows the PDF page and excerpt behind every answer.
 
