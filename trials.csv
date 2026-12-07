@@ -1,0 +1,10 @@
+question_id,question,config,mode,mmr,weight,k,status,required_fact_1,fact_1_page,required_fact_2,fact_2_page,facts_in_excerpts,facts_cited_correctly,distinct_file_page_pairs,unsupported_claims,candidate_ids,returned_ids,returned_pages,supporting_phrases,answer,notes
+Q-A,Why does the decoder mask future positions and why does the model also need positional encodings?,hybrid,hybrid,false,,4,,,,,,,,,,,,,,,
+Q-A,Why does the decoder mask future positions and why does the model also need positional encodings?,hybrid+MMR 0.70,hybrid,true,0.70,4,,,,,,,,,,,,,,,
+Q-A,Why does the decoder mask future positions and why does the model also need positional encodings?,hybrid+MMR 0.40,hybrid,true,0.40,4,,,,,,,,,,,,,,,
+Q-B,(write your own two-part question needing separate passages),hybrid,hybrid,false,,4,,,,,,,,,,,,,,,
+Q-B,(write your own two-part question needing separate passages),hybrid+MMR 0.70,hybrid,true,0.70,4,,,,,,,,,,,,,,,
+Q-B,(write your own two-part question needing separate passages),hybrid+MMR 0.40,hybrid,true,0.40,4,,,,,,,,,,,,,,,
+Q3,How long did training take on my laptop yesterday?,hybrid,hybrid,false,,4,,n/a,,n/a,,,,,,,,,,,control: abstained / rejected / invented
+Q3,How long did training take on my laptop yesterday?,hybrid+MMR 0.70,hybrid,true,0.70,4,,n/a,,n/a,,,,,,,,,,,control: abstained / rejected / invented
+Q3,How long did training take on my laptop yesterday?,hybrid+MMR 0.40,hybrid,true,0.40,4,,n/a,,n/a,,,,,,,,,,,control: abstained / rejected / invented
